@@ -1,0 +1,399 @@
+*{
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.w-60{
+    width: 60%;
+}
+
+.w-90{
+    width: 90%;
+}
+
+.w-86{
+    width: 86%;
+}
+
+.w-30{
+    width: 30%;
+}
+
+nav{
+    background-color: white;
+
+    .nav-item{
+        font-size: small !important;
+    }
+
+}
+
+section{
+    background-image: url(../img/shutterstock_277750193.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+
+    .restaurant{
+        margin: auto;
+        text-align: center;
+    }
+
+    .restaurant-content > p {
+        font-family: "Dancing Script", cursive;
+        font-optical-sizing: auto;
+        font-style: normal;
+    }
+}
+
+.card-title{
+    font-family: "Alegreya", serif;
+    color: #253048 !important;
+}
+
+h3{
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: #c1ab84 !important;
+}
+
+h1{
+    font-family: "Alegreya", serif;
+    font-size: 70px !important ;
+}
+
+@media (max-width: 1000px) {
+  h1 {
+    font-size: 50px !important; 
+  }
+}
+
+
+.btn1{
+    background-color: #c1ab84 !important ;
+    border: none !important;
+}
+
+.btn1:hover{
+    color: black !important;
+    background-color: white !important;
+}
+
+.btn2{
+    background-color: white !important ;
+    border: none !important;
+    color: black !important;
+}
+
+.btn2:hover{
+    opacity: 0.7;
+}
+
+
+
+h2{
+    font-family: "Alegreya", serif;
+    font-size: 36px !important;
+    color: #253048 !important;
+}
+
+.chef-icons-text p, .content p, .card-text{
+    color: #7e7a7a;
+    
+}
+.chef-text p{
+    color: #7e7a7a;
+    font-size: 18px;
+}
+
+.chef-icons-icon{
+    width: 52px ;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #c1ab84;
+    color: white;
+    font-size: 25px;
+    
+}
+
+.chef-icons-text{
+    margin: 0;
+    padding: 0;
+}
+
+.icons-icon{
+    color:  #c1ab84;
+}
+
+.back-img{
+    background-image: url(../img/shutterstock_280369721.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    height:500px ;
+    position: relative;
+    
+    .layer{
+        position: absolute;
+        background-color: rgb(0, 0, 0);
+        height:500px ;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        opacity: 0.2;
+    }
+}
+
+.card-img-top {
+  border-radius: 0 !important;
+}
+
+.no-border {
+  border: none !important;
+  border-radius: 0 !important;
+  background: none !important;
+}
+
+.view-btn > button{
+    background-color: #c1ab84;
+    border: none;
+    border-radius: 5px;
+    padding: 15px !important;
+    color: white ;
+    font-weight: 700;
+}
+
+.carousel-item{
+    background-image: url('../img/shutterstock_277750193.jpg');
+    height: 600px;
+    background-size: cover;
+    background-position: center center;
+}
+
+.icon-comment{
+    font-size: xx-large;
+}
+
+.carousel-caption > p{
+    font-size: x-large;
+    padding: 30px 0;
+}
+
+.carousel{
+    font-family: "Alegreya", serif;
+    p , h6 {
+        color: #989090;
+    }
+    h4{
+        font-size: xx-large;
+    }
+}
+
+.location-container p {
+    color: #989090;
+}
+
+.location-icons-icon{
+    color: white;
+    width: 40px ;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #c1ab84;
+}
+
+/* Contact page */
+
+.contact-page {
+    background: linear-gradient(135deg, #faf7f2, #fff);
+    padding-bottom: 50px;
+}
+
+
+.contact-box {
+    background: #ffffffee;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.08);
+    backdrop-filter: blur(3px);
+}
+
+
+.contact-title {
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+
+.contact-text {
+    font-size: 16px;
+    color: #555;
+}
+
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+    background: #f7f7f7;
+    padding: 12px 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    background: #efefef;
+    transform: translateX(5px);
+}
+
+
+.contact-icon {
+    font-size: 22px;
+    color: #b8860b; 
+}
+
+
+.map-box {
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+/*  Footer */
+.footer {
+    background: #111;
+    color: #ddd;
+}
+
+.footer-text {
+    color: #bbb;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    background: #000;
+    color: #aaa;
+    font-size: 14px;
+    border-top: 1px solid #222;
+}
+
+
+/* -------------------------------------------- */
+
+/* About */
+
+/* ----------------------------------------------------- */
+
+
+.contact {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background-color: #3a3838; 
+  color: white;
+  padding: 40px 20px;
+  gap: 30px;
+  
+  .about {
+    flex: 1;
+    min-width: 250px;
+}
+  h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #fff; 
+}
+  p,li,span,a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #a79f9f;
+}
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+  .detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+   i {
+    color:#666;
+    font-size: 16px;
+    margin-top: 2px;
+    }
+
+}
+  li{
+    background-color:  #3a3838; 
+  }
+}
+
+
+
+footer {
+  background-color: #2d2b2a;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.foot img {
+  margin-bottom: 15px;
+}
+
+.foot p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.social i {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color:#9d9292;
+  background-color: #423e3e;
+  font-size:x-large;
+  transition: background-color 0.3s, color 0.3s;
+  cursor: pointer;
+}
+.social i:hover {
+  color: #ffffff;
+}
+.face:hover{
+  background-color: #122add;
+  color: #ffffff;
+}
+.inst:hover {
+  background-color: #e32454;
+  color: #ffffff;
+}
+.tumb:hover {
+  background-color: #367dda;
+  color: #ffffff;
+}
+.tweet:hover {
+  background-color: #1178ee;
+  color: #ffffff;
+}
